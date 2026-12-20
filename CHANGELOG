@@ -2,6 +2,10 @@
 * RECENT CHANGES
 *******************************************************************************
 
+=== 1.0.37 ===
+* Some optimizations related to memory copies.
+* Updated build scripts and dependencies.
+
 === 1.0.36 ===
 * Optimized CPU consumption: FFT analysis is not performed when UI is not active.
 * Added possibility to change the crossover slope.
